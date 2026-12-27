@@ -149,3 +149,7 @@ L. Banetta, F. Leone, C. Anzivino, M. S. Murillo and A. Zaccone
 *Physical Review E* **106**, 044610 (2022)
 
 A preprint of the article is available in the [`papers/`](papers/) directory of this repository.
+
+## Stay updated
+
+[Follow Alessio Zaccone on GitHub](https://github.com/ZacconeAlessio) for new research software, analytical models and reproducible examples in nonaffine elasticity, glass physics, rheology and jamming.
