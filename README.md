@@ -150,6 +150,10 @@ L. Banetta, F. Leone, C. Anzivino, M. S. Murillo and A. Zaccone
 
 A preprint of the article is available in the [`papers/`](papers/) directory of this repository.
 
+## Explore related research software
+
+- [Colloidal-Structure-Factor-under-Shear](https://github.com/ZacconeAlessio/Colloidal-Structure-Factor-under-Shear) — Static structure factors at low to moderate Péclet numbers.
+
 ## Stay updated
 
 [Follow Alessio Zaccone on GitHub](https://github.com/ZacconeAlessio) for new research software, analytical models and reproducible examples in nonaffine elasticity, glass physics, rheology and jamming.
